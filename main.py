@@ -205,9 +205,9 @@ def main():
                 if dl_speed >= 150 and ping <= 20:
                     status_text = "Good speed and low latency"
                 elif dl_speed < 60 or ping > 40:
-                    status_text = "A bunch of idiots decided to stream 4K movies all at once, or the ISP's mice were busy chewing on the fiber line again, whatever"
+                    status_text = "Degraded performance detected (low throughput or high latency)"
                 else:
-                    status_text = "At least it works, I guess"
+                    status_text = "Moderate connection performance"
 
                 msg = MINI_REPORT_TEMPLATE.format(
                     timestamp=metric.timestamp.strftime("%Y-%m-%d %H:%M:%S"),
